@@ -1,0 +1,40 @@
+<resources>
+    <string name="app_name">Auto Clock In</string>
+    <string name="settings_title">Settings</string>
+    <string name="accessibility_service_name">Auto Clock In Service</string>
+    <string name="accessibility_service_description">Automates clock-in process in Keka app when at workplace location</string>
+
+    <!-- Main Screen -->
+    <string name="status_enabled">Auto Clock-In: ENABLED</string>
+    <string name="status_disabled">Auto Clock-In: DISABLED</string>
+    <string name="btn_enable">Enable Auto Clock-In</string>
+    <string name="btn_disable">Disable Auto Clock-In</string>
+    <string name="btn_open_keka">Open Keka Now</string>
+    <string name="btn_test_click">Test Accessibility Click</string>
+
+    <!-- Settings -->
+    <string name="settings_workplace_location">Workplace Location</string>
+    <string name="settings_latitude">Latitude</string>
+    <string name="settings_longitude">Longitude</string>
+    <string name="settings_geofence_radius">Geofence Radius (meters)</string>
+    <string name="settings_clock_in_time">Clock-In Time</string>
+    <string name="settings_clock_out_time">Clock-Out Time</string>
+    <string name="settings_enabled_days">Enabled Days</string>
+    <string name="save">Save</string>
+
+    <!-- Status messages -->
+    <string name="location_permission_needed">Location permission required</string>
+    <string name="accessibility_not_enabled">Accessibility service not enabled. Please enable in Settings > Accessibility</string>
+    <string name="battery_optimization_warning">Disable battery optimization for this app for reliable scheduling</string>
+    <string name="workplace_coordinates_saved">Workplace coordinates saved</string>
+    <string name="settings_saved">Settings saved successfully</string>
+
+    <!-- Logs -->
+    <string name="logs_title">Activity Logs</string>
+    <string name="log_triggered">Auto clock-in triggered</string>
+    <string name="log_skipped_location">Skipped - not at workplace location</string>
+    <string name="log_skipped_time">Skipped - outside scheduled hours</string>
+    <string name="log_error">Error: %s</string>
+    <string name="log_success">Clock-in successful</string>
+    <string name="log_accessibility_click">Accessibility click performed</string>
+</resources>
